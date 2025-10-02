@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> الخرسانة الجاهزة - شركة صروح الشامي | الرياض</title>
+  <meta name="description" content=" شؤكة صروح الشامي المورد الاول للخرسانة الجاهزة في السعودية، توصيل سىريعو جودة  عالية واسعار تنافسية  التوصيل في الرياض من شركة صروح الشامي">
+  <meta name="keywords" content="الخرسانة الجاهزة, صروح الشامي, توريد الخرسانة, الخرسانة بالرياض, بناء, مشاريع سعودية">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color:#f5f7fa; color:#333; line-height:1.7; }
+
+    /* شريط التنقل */
+    .navbar { background: linear-gradient(135deg, #2c5aa0 0%, #1a3a6e 100%); padding:15px 0; box-shadow:0 4px 12px rgba(0,0,0,0.1); position:sticky; top:0; z-index:1000; }
+    .nav-container { display:flex; justify-content:space-between; align-items:center; max-width:1200px; margin:0 auto; padding:0 20px; }
+    .logo { display:flex; align-items:center; gap:10px; }
+    .logo-img { width:50px; height:50px; border-radius:50%; object-fit:cover; border:2px solid white; }
+    .logo-text { color:white; font-size:1.5rem; font-weight:bold; }
+    .nav-links { display:flex; list-style:none; gap:25px; }
+    .nav-links a { color:white; text-decoration:none; font-weight:500; transition:all 0.3s; display:flex; align-items:center; gap:5px; }
+    .nav-links a:hover { color:#f39c12; }
+    .nav-buttons { display:flex; gap:15px; }
+    .btn-nav { padding:10px 20px; border-radius:5px; text-decoration:none; font-weight:bold; transition:all 0.3s; }
+    .btn-home { background-color:transparent; color:white; border:2px solid white; }
+    .btn-contact { background-color:#f39c12; color:white; border:2px solid #f39c12; }
+    .btn-home:hover { background-color: rgba(255,255,255,0.1); }
+    .btn-contact:hover { background-color:#e67e22; border-color:#e67e22; }
+
+    /* قسم الهيدر */
+    .articles-header {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url('https://betonparszagros.com/wp-content/uploads/2020/12/concrete-types-betonparszagros-min.jpg');
+      background-size: cover;
+      background-position: center;
+      color:white;
+      text-align:center;
+      padding:100px 20px;
+    }
+    .articles-header h1 { font-size:3rem; margin-bottom:20px; }
+    .articles-header p { font-size:1.2rem; max-width:800px; margin:0 auto; }
+
+    /* قسم المقالات */
+    .articles-section { max-width:1200px; margin:0 auto; padding:60px 20px; }
+    .article { background:white; border-radius:10px; box-shadow:0 10px 30px rgba(0,0,0,0.1); margin-bottom:50px; overflow:hidden; transition:transform 0.3s; }
+    .article:hover { transform:translateY(-5px); }
+    .article-header { padding:30px 30px 0; }
+    .article-title { font-size:1.8rem; color:#2c5aa0; margin-bottom:15px; display:flex; align-items:center; gap:10px; }
+    .article-icon { color:#f39c12; font-size:1.5rem; }
+    .article-meta { display:flex; gap:15px; color:#666; margin-bottom:20px; font-size:0.9rem; }
+    .article-image { width:100%; height:300px; object-fit:cover; }
+    .article-content { padding:30px; }
+    .article-content h3 { color:#2c5aa0; margin:25px 0 15px; font-size:1.4rem; }
+    .article-content p { margin-bottom:15px; text-align:justify; }
+    .article-content ul, .article-content ol { margin:15px 0; padding-right:20px; }
+    .article-content li { margin-bottom:8px; }
+    .feature-box { background:#f8f9fa; border-right:4px solid #2c5aa0; padding:20px; margin:20px 0; border-radius:5px; }
+    .feature-box h4 { color:#2c5aa0; margin-bottom:10px; display:flex; align-items:center; gap:8px; }
+
+    /* الفوتر */
+    footer { background:#1a3a6e; color:white; padding:40px 20px; text-align:center; }
+    footer a { color:#f39c12; text-decoration:none; margin:0 10px; }
+    footer a:hover { text-decoration:underline; }
+    footer p { margin-top:15px; font-size:0.9rem; }
+
+    /* التجاوب */
+    @media (max-width:768px) {
+      .nav-container { flex-direction:column; gap:15px; }
+      .nav-links { flex-wrap:wrap; justify-content:center; }
+      .articles-header h1 { font-size:2.2rem; }
+      .article-title { font-size:1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شريط التنقل -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="logo.jpg" alt="شعار شركة صروح الشامي" class="logo-img">
+        <div class="logo-text">صروح الشامي للخرسانة</div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#article1"><i class="fas fa-home"></i> الرئيسية</a></li>
+        <li><a href="tel:0500944612"><i class="fas fa-newspaper"></i> اتصل بنا</a></li>
+
+      </ul>
+      <div class="nav-buttons">
+        <a href="index.html" class="btn-nav btn-home"><i class="fas fa-arrow-right"></i> العودة للرئيسية</a>
+        <a href="https://wa.me/+966500944612" class="btn-nav btn-contact"><i class="fas fa-phone"></i>  وتساب</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- هيدر المقالات -->
+  <header class="articles-header">
+    <h1>توريد الخرسانة الجاهزة في السعودية</h1>
+    <p>دليلك الشامل لكل ما يتعلق بالخرسانة الجاهزة في الرياض والمملكة العربية السعودية - جودة، مواصفات، تطبيقات، ونصائح</p>
+  </header>
+
+  <!-- قسم المقالات -->
+  <section class="articles-section">
+       <article id="article1" class="article">
+      <div class="article-header">
+        <h2 class="article-title">
+          <i class="fas fa-question-circle article-icon"></i>
+          ما هي الخرسانة الجاهزة؟
+        </h2>
+        <div class="article-meta">
+          <span><i class="far fa-calendar"></i> 15 مارس 2023</span>
+          <span><i class="far fa-user"></i> فريق صروح الشامي</span>
+          <span><i class="far fa-folder"></i> الخرسانة الجاهزة</span>
+        </div>
+      </div>
+      <img src="https://ey82g24iyjf.exactdn.com/wp-content/uploads/2019/09/%D8%A7%D9%84%D8%AE%D8%B1%D8%B3%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D9%87%D8%B2%D8%A9.webp" alt="الخرسانة الجاهزة في السعودية" class="article-image">
+      <div class="article-content">
+        <p>الخرسانة الجاهزة هي خليط متجانس من الأسمنت، الركام (الرمل والحصى)، والماء، يتم خلطه في محطات خلط مركزية ثم نقلها إلى موقع البناء في شاحنات خاصة مجهزة بخلاطات دوارة. تعتبر الخرسانة الجاهزة من أهم مواد البناء في المملكة العربية السعودية وخاصة في مدينة الرياض، حيث تلعب دوراً حيوياً في مشاريع البناء والتشييد العملاقة التي تشهدها المملكة ضمن رؤية 2030.</p>
+        
+        <h3>مكونات الخرسانة الجاهزة الأساسية</h3>
+        <p>تتكون الخرسانة الجاهزة من عدة مكونات رئيسية يتم خلطها بنسب محددة بدقة للحصول على المنتج النهائي المتجانس والمتوافق مع المواصفات السعودية:</p>
+        <ul>
+          <li><strong>الأسمنت:</strong> المادة الرابطة التي تعطي الخرسانة قوتها وتماسكها</li>
+          <li><strong>الركام:</strong> يشمل الرمل الناعم والحصى الخشن بنسب مدروسة</li>
+          <li><strong>الماء:</strong> ضروري لتفاعلات التماسك والإماهة في الأسمنت</li>
+          <li><strong>الإضافات الكيميائية:</strong> لتحسين خواص الخرسانة مثل مقاومة الماء أو تسريع التصلب</li>
+        </ul>
+        
+        <h3>فوائد استخدام الخرسانة الجاهزة في مشاريع الرياض</h3>
+        <p>في مدينة الرياض، حيث تنتشر مشاريع البناء الضخمة، تبرز أهمية الخرسانة الجاهزة في توفير الوقت والجهد وتحقيق أعلى معايير الجودة. من أبرز فوائدها:</p>
+        <ol>
+          <li>ضمان الجودة والاتساق في الخلطات الخرسانية</li>
+          <li>توفير الوقت والجهد في موقع البناء</li>
+          <li>تقليل الفاقد من المواد الخام</li>
+          <li>الالتزام بالمواصفات القياسية السعودية</li>
+          <li>القدرة على تلبية متطلبات المشاريع الكبيرة في وقت قياسي</li>
+        </ol>
+        
+        <div class="feature-box">
+          <h4><i class="fas fa-lightbulb"></i> معلومة مهمة</h4>
+          <p>تشير الإحصاءات إلى أن سوق الخرسانة الجاهزة في المملكة العربية السعودية ينمو بمعدل سنوي يصل إلى 7.5%، مما يعكس الطلب المتزايد على هذه المادة الحيوية في قطاع البناء والتشييد السعودي.</p>
+        </div>
+        
+        <p>في الختام، تعتبر الخرسانة الجاهزة من الركائز الأساسية في صناعة البناء في المملكة العربية السعودية، وتلعب شركة صروح الشامي دوراً محورياً في توفير هذه المادة بجودة عالية في الرياض وجميع أنحاء المملكة، مع الالتزام التام بمعايير الجودة والسلامة السعودية والدولية.</p>
+      </div>
+    </article>
+    
+    <!-- المقالات كما هي، محتوى لا يتغير، الصور تم تحديث روابطها -->
+  <article id="article3" class="article">
+      <div class="article-header">
+        <h2 class="article-title">
+          <i class="fas fa-trophy article-icon"></i>
+          لماذا تختار الخرسانة الجاهزة من شركتنا في الرياض؟
+        </h2>
+        <div class="article-meta">
+          <span><i class="far fa-calendar"></i> 10 مارس 2023</span>
+          <span><i class="far fa-user"></i> فريق صروح الشامي</span>
+          <span><i class="far fa-folder"></i> خدماتنا</span>
+        </div>
+      </div>
+      <img src="https://precon.sa/concrete/wp-content/uploads/2024/11/WhatsApp-Image-2024-12-22-at-8.34.38-PM.jpeg" alt="الخرسانة الجاهزة من صروح الشامي في الرياض" class="article-image">
+      <div class="article-content">
+        <p>في سوق تنافسي مثل سوق الخرسانة الجاهزة في الرياض، تبرز شركة صروح الشامي كخيار أول للمقاولين والمطورين بفضل تميزها في الجودة، الخدمة، والالتزام بمعايير الصناعة. في هذا المقال، نستعرض الأسباب التي تجعلنا الخيار الأمثل لمشاريعكم في العاصمة السعودية الرياض.</p>
+        
+        <h3>خبرة ممتدة في قطاع الخرسانة السعودي</h3>
+        <p>تمتلك شركة صروح الشامي خبرة تزيد عن 15 عاماً في مجال توريد الخرسانة الجاهزة في المملكة العربية السعودية، وقد شاركنا في توريد الخرسانة للعديد من المشاريع العملاقة في الرياض. هذه الخبرة الممتدة تمنحنا فهماً عميقاً لاحتياجات السوق السعودي والتحديات الفريدة التي تواجه مشاريع البناء في المملكة.</p>
+        
+        <h3>جودة لا تُضاهى ومواصفات سعودية</h3>
+        <p>نلتزم في صروح الشامي بأعلى معايير الجودة العالمية، مع الالتزام الكامل بالمواصفات القياسية السعودية للخرسانة. نحن نستخدم أحدث التقنيات في خلط وتجهيز الخرسانة، ونتابع كل دفعة من لحظة الخلط حتى التسليم لضمان جودتها وملاءمتها لمتطلبات المشروع.</p>
+        
+        <h3>تشكيلة واسعة من منتجات الخرسانة</h3>
+        <p>نقدم في صروح الشامي تشكيلة شاملة من أنواع الخرسانة الجاهزة المناسبة لمختلف التطبيقات الإنشائية في الرياض، تشمل:</p>
+        <ul>
+          <li>الخرسانة العادية للاستخدامات العامة</li>
+          <li>الخرسانة عالية المقاومة للمشاريع الضخمة</li>
+          <li>الخرسانة المسلحة بالألياف للهياكل المعقدة</li>
+          <li>الخرسانة ذاتية الدمك للمساحات الضيقة</li>
+          <li>الخرسانة المقاومة للكبريتات للمناطق ذات التربة المالحة</li>
+        </ul>
+        
+        <div class="feature-box">
+          <h4><i class="fas fa-award"></i> تميزنا في الرياض</h4>
+          <p>نفخر في صروح الشامي بأننا من أوائل شركات الخرسانة الجاهزة في الرياض التي حصلت على شهادة الجودة السعودية في تصنيع الخرسانة، مما يعكس التزامنا بتقديم منتجات بمواصفات قياسية تضمن متانة وسلامة المنشآت.</p>
+        </div>
+        
+        <h3>خدمة توصيل سريعة وموثوقة</h3>
+        <p>تمتلك صروح الشامي أسطولاً حديثاً من شاحنات خلط ونقل الخرسانة، مما يمكننا من تقديم خدمة توصيل سريعة وموثوقة لجميع أنحاء الرياض. نحن نضمن وصول الخرسانة إلى موقع المشروع في الوقت المحدد وبالحالة المثالية للصب، مما يساهم في تسريع وتيرة العمل وتجنب التأخيرات المكلفة.</p>
+        
+        <h3>فريق فني متخصص وخدمة عملاء متميزة</h3>
+        <p>يضم فريق صروح الشامي مهندسين وفنيين متخصصين في مجال الخرسانة والإنشاءات، مما يمكننا من تقديم استشارات فنية قيمة لعملائنا في الرياض. نحن لا نقتصر على توريد الخرسانة فحسب، بل نقدم حلولاً متكاملة تدعم نجاح مشاريع عملائنا من البداية حتى النهاية.</p>
+        
+        <h3>أسعار تنافسية ومرونة في التعامل</h3>
+        <p>نقدم في صروح الشامي أسعاراً تنافسية للخرسانة الجاهزة في سوق الرياض، مع مرونة في التعامل تلبي احتياجات العملاء المختلفة. سواء كان مشروعك سكنياً صغيراً أو مشروعاً عملاقاً، فإننا نقدم حلولاً تسعيرية مرنة تناسب ميزانيتك دون المساس بجودة المنتج.</p>
+        
+        <p>في الختام، تظل شركة صروح الشامي الخيار الأمثل للخرسانة الجاهزة في الرياض بفضل التزامنا بالجودة، الخبرة الممتدة، التشكيلة الواسعة، والخدمة المتميزة. نحن نعتبر أنفسنا شركاء في نجاح مشاريع عملائنا، ونسعى دائماً لتقديم قيمة مضافة تتجاوز مجرد توريد الخرسانة.</p>
+      </div>
+    </article>
+
+    <article id="article2" class="article">
+      <div class="article-header">
+        <h2 class="article-title">
+          <i class="fas fa-star article-icon"></i>
+          مميزات الخرسانة الجاهزة في البناء الحديث
+        </h2>
+        <div class="article-meta">
+          <span><i class="far fa-calendar"></i> 12 مارس 2023</span>
+          <span><i class="far fa-user"></i> فريق صروح الشامي</span>
+          <span><i class="far fa-folder"></i> البناء الحديث</span>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1503387762757-2f244bf0c494?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="مميزات الخرسانة الجاهزة في البناء السعودي" class="article-image">
+      <div class="article-content">
+        <p>تشهد المملكة العربية السعودية وخاصة مدينة الرياض طفرة غير مسبوقة في قطاع البناء والتشييد، حيث أصبحت الخرسانة الجاهزة الخيار الأمثل للمشاريع العصرية بفضل مميزاتها العديدة التي تناسب متطلبات البناء الحديث. في هذا المقال، نستعرض أبرز مميزات الخرسانة الجاهزة التي جعلتها الخيار الأول للمقاولين والمطورين في السعودية.</p>
+        
+        <h3>الجودة والاتساق في الأداء</h3>
+        <p>تتميز الخرسانة الجاهزة بجودة عالية واتساق في الخواص الميكانيكية والفيزيائية، وذلك نتيجة الخلط المركزي في محطات مجهزة بأحدث التقنيات. في شركة صروح الشامي، نضمن أن كل دفعة من الخرسانة الجاهزة تتوافق مع المواصفات القياسية السعودية والدولية، مما يضمن متانة المباني وطول عمرها الافتراضي.</p>
+        
+        <h3>الكفاءة في الوقت والتكلفة</h3>
+        <p>توفر الخرسانة الجاهزة وقتاً كبيراً في موقع البناء مقارنة بالخرسانة التقليدية، حيث يتم تسليمها جاهزة للصب مباشرة. هذا يترجم إلى توفير في التكاليف الإجمالية للمشروع، خاصة في المشاريع الكبيرة في الرياض التي تتطلب كميات هائلة من الخرسانة في فترات زمنية محدودة.</p>
+        
+        <h3>المرونة في التصميم والتنفيذ</h3>
+        <p>تتيح الخرسانة الجاهزة مرونة كبيرة في التصميم المعماري والإنشائي، حيث يمكن إنتاج خلطات خرسانية متخصصة تناسب التصاميم المعقدة والمتطلبات الإنشائية الخاصة. في صروح الشامي، نقدم تشكيلة واسعة من الخلطات الخرسانية المصممة خصيصاً لتلبية احتياجات المشاريع المختلفة في المملكة العربية السعودية.</p>
+        
+        <div class="feature-box">
+          <h4><i class="fas fa-chart-line"></i> إحصائية مهمة</h4>
+          <p>تشير الدراسات إلى أن استخدام الخرسانة الجاهزة في البناء يقلل من وقت التنفيذ بنسبة تصل إلى 40% مقارنة بالطرق التقليدية، مما يساهم في تسريع وتيرة إنجاز المشاريع الإنشائية في المملكة.</p>
+        </div>
+        
+        <h3>الاستدامة والحفاظ على البيئة</h3>
+        <p>تساهم الخرسانة الجاهزة في تحقيق مبادئ البناء المستدام، حيث يقلل نظام الإنتاج المركزي من الهدر في المواد الخام ويحد من التأثير البيئي لعمليات البناء. تلتزم شركة صروح الشامي بمعايير الاستدامة في جميع عملياتها، انسجاماً مع رؤية المملكة العربية السعودية 2030 التي تركز على حماية البيئة وترشيد الاستهلاك.</p>
+        
+        <h3>الأمان والموثوقية</h3>
+        <p>تضمن الخرسانة الجاهزة مستويات عالية من الأمان والموثوقية في المنشآت، بفضل الرقابة الصارمة على جودة المواد وطرق الإنتاج. في صروح الشامي، نتبع أنظمة مراقبة جودة صارمة تضمن أن منتجاتنا تلبي أعلى معايير الأمان المطلوبة في قطاع البناء السعودي.</p>
+        
+        <p>في الختام، تمثل الخرسانة الجاهزة نقلة نوعية في صناعة البناء في المملكة العربية السعودية، وتوفر حلاً مثالياً لمتطلبات البناء الحديث من حيث الجودة، الكفاءة، المرونة، والاستدامة. تظل شركة صروح الشامي شريكاً موثوقاً لتوريد الخرسانة الجاهزة بجودة عالية في الرياض وجميع أنحاء المملكة.</p>
+      </div>
+    </article>
+
+  <!-- الفوتر -->
+  <footer>
+    <p>© 2025 شركة صروح الشامي للخرسانة الجاهزة بالرياض. جميع الحقوق محفوظة.</p>
+    <p>
+      تابعنا على: 
+      <a href="#"><i class="fab fa-facebook"></i> فيسبوك</a> |
+      <a href="#"><i class="fab fa-twitter"></i> تويتر</a> |
+      <a href="#"><i class="fab fa-instagram"></i> إنستغرام</a>
+    </p>
+  </footer>
+
+  <script src="script.js">
+    
+  </script>
+</body>
+</html>
